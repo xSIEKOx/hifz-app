@@ -1,5 +1,5 @@
 /* ===== Service Worker — العمل بدون إنترنت ===== */
-const CACHE_NAME = 'hifz-pwa-v1';
+const CACHE_NAME = 'hifz-pwa-v2';
 
 const PRECACHE = [
   './',
